@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>كُتبي | عالم الروايات والكتب بالمغرب</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        :root { --gold: #d1b06b; --dark: #1a1a1a; --light: #fdfcf0; --white: #ffffff; }
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; margin: 0; background-color: var(--light); color: var(--dark); line-height: 1.6; }
+        
+        /* Header & Logo */
+        header { background: var(--white); padding: 20px; text-align: center; border-bottom: 4px solid var(--gold); position: sticky; top: 0; z-index: 1000; }
+        .logo { font-size: 2.5em; font-weight: bold; color: var(--dark); margin: 0; }
+        .logo span { color: var(--gold); }
+
+        /* Hero Section */
+        .hero { padding: 80px 20px; text-align: center; background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80'); background-size: cover; color: white; }
+        .hero h1 { font-size: 2.8em; margin-bottom: 10px; }
+        .hero p { font-size: 1.2em; max-width: 600px; margin: 0 auto 20px; }
+
+        /* Features Section */
+        .features { display: flex; justify-content: space-around; padding: 40px 20px; background: var(--white); text-align: center; flex-wrap: wrap; }
+        .feature-item { flex: 1; min-width: 250px; margin: 10px; padding: 20px; }
+        .feature-item i { font-size: 2em; color: var(--gold); margin-bottom: 10px; }
+
+        /* Books Gallery */
+        .gallery { padding: 50px 20px; text-align: center; }
+        .books-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; max-width: 1200px; margin: 0 auto; }
+        .book-card { background: white; padding: 15px; border-radius: 10px; box-shadow: 0 4px 6px rgba(0,0,0,0.1); border-bottom: 3px solid var(--gold); }
+        .book-card img { width: 100%; border-radius: 5px; height: 300px; object-fit: cover; }
+        .book-card h3 { margin: 15px 0 5px; }
+        .price { color: var(--gold); font-weight: bold; font-size: 1.2em; }
+
+        /* CTA Button */
+        .whatsapp-btn { display: inline-block; background: #25d366; color: white; padding: 15px 40px; border-radius: 50px; text-decoration: none; font-weight: bold; margin: 30px 0; font-size: 1.1em; transition: 0.3s; }
+        .whatsapp-btn:hover { transform: translateY(-3px); box-shadow: 0 5px 15px rgba(37,211,102,0.4); }
+
+        footer { background: var(--dark); color: white; padding: 40px 20px; text-align: center; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">كُتبي <span>| KUTUBI</span></div>
+    </header>
+
+    <section class="hero">
+        <h1>خيرُ جليسٍ في الزمانِ كتابُ</h1>
+        <p>مرحباً بك في وجهتك الأولى لأفضل الروايات والكتب العالمية والمحلية بالمغرب.</p>
+        <a href="https://wa.me/212765575843" class="whatsapp-btn"><i class="fab fa-whatsapp"></i> اطلب الآن عبر واتساب</a>
+    </section>
+
+    <section class="features">
+        <div class="feature-item">
+            <i class="fas fa-truck"></i>
+            <h3>توصيل سريع</h3>
+            <p>لكل المدن المغربية في وقت قياسي.</p>
+        </div>
+        <div class="feature-item">
+            <i class="fas fa-hand-holding-usd"></i>
+            <h3>الدفع عند الاستلام</h3>
+            <p>تخلص حتى توصلك الأمانة بين يديك.</p>
+        </div>
+        <div class="feature-item">
+            <i class="fas fa-check-circle"></i>
+            <h3>جودة أصلية</h3>
+            <p>كتب بجودة ورق ممتازة وطبعة أصلية.</p>
+        </div>
+    </section>
+
+    <section class="gallery">
+        <h2>وصل حديثاً 🔥</h2>
+        <div class="books-grid">
+            <div class="book-card">
+                <img src="https://images.unsplash.com/photo-1544947950-fa07a98d237f?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60" alt="كتاب">
+                <h3>روايات عالمية</h3>
+                <p class="price">ابتداءً من 49 درهم</p>
+            </div>
+            <div class="book-card">
+                <img src="https://images.unsplash.com/photo-1589829085413-56de8ae18c73?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60" alt="كتاب">
+                <h3>كتب تطوير الذات</h3>
+                <p class="price">ابتداءً من 59 درهم</p>
+            </div>
+            <div class="book-card">
+                <img src="https://images.unsplash.com/photo-1512820790803-83ca734da794?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60" alt="كتاب">
+                <h3>الأكثر مبيعاً</h3>
+                <p class="price">عروض خاصة</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>متجر كُتبي - صُنع بكل حب للقراء في المغرب</p>
+        <p><i class="fas fa-phone"></i> +212 765-575843</p>
+        <div style="margin-top: 20px;">
+            <a href="#" style="color: var(--gold); margin: 0 10px; text-decoration: none;">فيسبوك</a>
+            <a href="#" style="color: var(--gold); margin: 0 10px; text-decoration: none;">إنستغرام</a>
+        </div>
+    </footer>
+
+</body>
+</html>
+
